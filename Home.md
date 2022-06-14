@@ -5,10 +5,6 @@
 
 # __Details__
 
-### this website is about website development and design company project number { 2 }
-
-
-
 # tools I used  _________________________________
 
 # 1. html5
